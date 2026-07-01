@@ -1,0 +1,23 @@
+# Python
+api/.venv/
+api/__pycache__/
+api/**/__pycache__/
+api/*.pyc
+api/.env
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+frontend/.env
+
+# Test/throwaway scripts
+api/test_db.py
+api/test_upload.py
+api/test_grilling.py
+api/create_test_user.py
+api/test_upload.ps1
+
+# OS
+.DS_Store
+Thumbs.db
