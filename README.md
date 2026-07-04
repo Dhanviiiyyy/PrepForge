@@ -4,13 +4,6 @@ An AI-powered interview preparation platform that extracts structured informatio
 
 Users upload a resume, select one of their projects, answer AI-generated questions about it, and receive structured feedback on their responses.
 
----
-
-## Demo
-
-Backend runs locally. Follow the setup instructions below.
-
-*A demo video can be added here.*
 
 ---
 
