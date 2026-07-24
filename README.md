@@ -85,17 +85,6 @@ All LLM interactions are centralized in `core/llm.py`, making it easier to chang
 
 ---
 
-## Current Limitations
-
-- Database schema is created using `Base.metadata.create_all()` instead of Alembic migrations.
-- Resume information is stored as JSONB instead of normalized tables.
-- Backend deployment has not been configured; the application currently runs locally.
-- Scanned PDFs requiring OCR are not supported.
-- Previous interview sessions are stored but are not yet displayed in the UI.
-- Automated unit and integration tests have not been added.
-
----
-
 ## Local Setup
 
 ### Prerequisites
