@@ -187,16 +187,6 @@ http://localhost:3000
 
 ---
 
-## Future Improvements
-
-- Add Alembic database migrations.
-- Deploy the backend to a cloud platform.
-- Support OCR for scanned resumes.
-- Display interview history and progress analytics.
-- Add automated unit and integration tests.
-- Improve question generation using conversation history and previous attempts.
-
----
 
 ## Author
 
