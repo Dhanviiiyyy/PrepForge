@@ -118,10 +118,10 @@ GEMINI_API_KEY=your_api_key
 ALLOWED_ORIGINS=http://localhost:3000
 ```
 
-Initialize the database:
+Create the database tables:
 
 ```bash
-python test_db.py
+python init_db.py
 ```
 
 Run the backend:

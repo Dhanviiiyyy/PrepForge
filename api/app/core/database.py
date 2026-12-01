@@ -18,7 +18,7 @@ if DATABASE_URL and "?" in DATABASE_URL:
 engine = create_async_engine(
     DATABASE_URL,
     connect_args={"ssl": "require"},
-    echo=True,
+    echo=os.getenv("SQL_ECHO") == "1",  # set SQL_ECHO=1 to log SQL
 )
 AsyncSessionLocal = sessionmaker(engine, class_=AsyncSession, expire_on_commit=False)
 
