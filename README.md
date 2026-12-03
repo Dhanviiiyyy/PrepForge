@@ -11,7 +11,7 @@ Users upload a resume, select one of their projects, answer AI-generated questio
 
 - Upload PDF resumes with validation for file type, size, and format.
 - Extract resume text using `pypdf`.
-- Convert resume content into structured data (education, skills, projects, experience, and positions of responsibility) using an LLM with Instructor and Pydantic.
+- Convert resume content into structured data (education, skills, projects, experience,and positions of responsibility) using an LLM with Instructor and Pydantic.
 - Generate project-specific technical interview questions based on the selected project.
 - Evaluate submitted answers and provide per-question feedback along with an overall assessment.
 - Authenticate users using Supabase Auth (JWT), with each user's data stored separately.
