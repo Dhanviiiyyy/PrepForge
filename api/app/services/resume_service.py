@@ -1,5 +1,5 @@
 # api/app/services/resume_service.py
-from app.core.llm import llm_client
+from app.core.llm import create_with_backoff, llm_client
 from app.schemas.resume import ExtractedResume
 from fastapi import UploadFile
 
@@ -94,18 +94,17 @@ async def extract_structured_resume(resume_text: str) -> ExtractedResume:
     fails to produce a valid structured response after retries.
     """
     try:
-        # api/app/services/resume_service.py — inside extract_structured_resume
-
-        result = await llm_client.chat.completions.create(
-    response_model=ExtractedResume,
-    max_retries=2,
-    messages=[
-        {
-            "role": "user",
-            "content": EXTRACTION_PROMPT.format(resume_text=resume_text),
-        }
-    ],
-)
+        result = await create_with_backoff(
+            llm_client,
+            response_model=ExtractedResume,
+            max_retries=2,
+            messages=[
+                {
+                    "role": "user",
+                    "content": EXTRACTION_PROMPT.format(resume_text=resume_text),
+                }
+            ],
+        )
     except Exception as e:
         raise ResumeValidationError(f"Failed to extract structured resume data: {e}")
 

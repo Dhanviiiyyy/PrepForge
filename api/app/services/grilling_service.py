@@ -1,6 +1,6 @@
 # api/app/services/grilling_service.py
 
-from app.core.llm import llm_client
+from app.core.llm import create_with_backoff, llm_client
 from app.schemas.grilling import GeneratedQuestions, GrillingFeedback, QuestionFeedback
 
 
@@ -53,7 +53,8 @@ async def generate_grilling_questions(
     technologies: list[str],
 ) -> GeneratedQuestions:
     try:
-        result = await llm_client.chat.completions.create(
+        result = await create_with_backoff(
+            llm_client,
             response_model=GeneratedQuestions,
             max_retries=2,
             messages=[
@@ -84,7 +85,8 @@ async def evaluate_answers(
     ])
 
     try:
-        result = await llm_client.chat.completions.create(
+        result = await create_with_backoff(
+            llm_client,
             response_model=GrillingFeedback,
             max_retries=2,
             messages=[
