@@ -188,6 +188,31 @@ python -m benchmark.run                # full pipeline with Gemini (needs GEMINI
 
 Results are written to `api/benchmark/results/`.
 
+### Results
+
+Full run on 3 December 2026 with `gemini-2.5-flash`, 20 synthetic resumes (5 per layout). Raw output: [`latest.md`](api/benchmark/results/latest.md), [`latest.json`](api/benchmark/results/latest.json).
+
+| Field | Precision | Recall | F1 |
+|---|---|---|---|
+| Skills | 100.0% | 100.0% | 100.0% |
+| Education entries | 100.0% | 100.0% | 100.0% |
+| Projects | 100.0% | 100.0% | 100.0% |
+| Project technologies | 100.0% | 100.0% | 100.0% |
+| Experience | 100.0% | 100.0% | 100.0% |
+| Positions of responsibility | 100.0% | 100.0% | 100.0% |
+
+- Items filed in the wrong section (club role as job, or job as club role): **0**
+- Failed extractions: **0** of 20
+- Median latency per resume: **4.4 s** (max 11.2 s, including retries)
+- Name / email / phone accuracy: 100% / 100% / 100%
+- PDF text coverage (pypdf): 100% of ground-truth strings found
+
+Notes:
+
+- Gemini returned `503 UNAVAILABLE` ("high demand") three times during this run. Those calls are retried with exponential backoff (`app/core/llm.py`), so they show up as extra latency rather than failures. Before that retry existed, an earlier run on the same day lost 3 of 20 resumes to 503s.
+- In two earlier runs the model returned resume_02's name doubled ("Kiran Pillai,Kiran Pillai"): name accuracy was 94.1% on the earlier 20-resume run and 66.7% on a 3-resume smoke run. It did not recur here, but extraction is not fully deterministic.
+- The set is synthetic and was built to cover known failure modes, so these scores are an upper bound on how the extractor does on real resumes, which have messier formatting.
+
 ---
 
 ## Testing

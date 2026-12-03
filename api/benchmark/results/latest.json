@@ -1,0 +1,1996 @@
+{
+  "model": "gemini-2.5-flash",
+  "summary": {
+    "resumes": 20,
+    "name_accuracy": 1.0,
+    "email_accuracy": 1.0,
+    "phone_accuracy": 1.0,
+    "skills": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 169,
+      "fp": 0,
+      "fn": 0
+    },
+    "education": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 31,
+      "fp": 0,
+      "fn": 0
+    },
+    "projects": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 62,
+      "fp": 0,
+      "fn": 0
+    },
+    "project_tech": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 173,
+      "fp": 0,
+      "fn": 0
+    },
+    "experience": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 23,
+      "fp": 0,
+      "fn": 0
+    },
+    "positions": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 31,
+      "fp": 0,
+      "fn": 0
+    },
+    "misfiled_items": 0,
+    "all_projects_exact": 1.0
+  },
+  "per_layout": {
+    "classic": {
+      "resumes": 5,
+      "name_accuracy": 1.0,
+      "email_accuracy": 1.0,
+      "phone_accuracy": 1.0,
+      "skills": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 43,
+        "fp": 0,
+        "fn": 0
+      },
+      "education": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "projects": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 13,
+        "fp": 0,
+        "fn": 0
+      },
+      "project_tech": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 33,
+        "fp": 0,
+        "fn": 0
+      },
+      "experience": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "positions": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "misfiled_items": 0,
+      "all_projects_exact": 1.0
+    },
+    "compact": {
+      "resumes": 5,
+      "name_accuracy": 1.0,
+      "email_accuracy": 1.0,
+      "phone_accuracy": 1.0,
+      "skills": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0
+      },
+      "education": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "projects": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 15,
+        "fp": 0,
+        "fn": 0
+      },
+      "project_tech": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 40,
+        "fp": 0,
+        "fn": 0
+      },
+      "experience": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "positions": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "misfiled_items": 0,
+      "all_projects_exact": 1.0
+    },
+    "table": {
+      "resumes": 5,
+      "name_accuracy": 1.0,
+      "email_accuracy": 1.0,
+      "phone_accuracy": 1.0,
+      "skills": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 39,
+        "fp": 0,
+        "fn": 0
+      },
+      "education": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "projects": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 16,
+        "fp": 0,
+        "fn": 0
+      },
+      "project_tech": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 46,
+        "fp": 0,
+        "fn": 0
+      },
+      "experience": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "positions": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 9,
+        "fp": 0,
+        "fn": 0
+      },
+      "misfiled_items": 0,
+      "all_projects_exact": 1.0
+    },
+    "two_column": {
+      "resumes": 5,
+      "name_accuracy": 1.0,
+      "email_accuracy": 1.0,
+      "phone_accuracy": 1.0,
+      "skills": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 42,
+        "fp": 0,
+        "fn": 0
+      },
+      "education": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0
+      },
+      "projects": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 18,
+        "fp": 0,
+        "fn": 0
+      },
+      "project_tech": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 54,
+        "fp": 0,
+        "fn": 0
+      },
+      "experience": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "positions": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "misfiled_items": 0,
+      "all_projects_exact": 1.0
+    }
+  },
+  "failures": 0,
+  "text_coverage_mean": 1.0,
+  "latencies_s": [
+    1.7161207999997714,
+    4.069483499999478,
+    6.7919373999975505,
+    2.9292836999993597,
+    4.509422999999515,
+    7.3493051000004925,
+    0.983716300001106,
+    1.6980086999974446,
+    7.855779000001348,
+    4.270166199999949,
+    9.02275279999958,
+    1.4251647999990382,
+    4.653269599999476,
+    1.25016659999892,
+    1.3707614999984798,
+    11.200743500001408,
+    8.950447400002304,
+    1.9279686999980186,
+    8.072321699997701,
+    9.838036599998304
+  ],
+  "per_resume": [
+    {
+      "id": "resume_01",
+      "layout": "classic",
+      "cases": "standard",
+      "text_coverage": 1.0,
+      "latency_s": 1.72,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Ishita Nair",
+        "email": "ishita.nair@example.com",
+        "phone": "+91 9639572182",
+        "education": [
+          {
+            "institution": "Silverpine Institute of Technology",
+            "degree": "B.Tech in Computer Science",
+            "year": "2024 - 2028",
+            "cgpa": "9.48"
+          }
+        ],
+        "skills": [
+          "Next.js",
+          "FastAPI",
+          "Git",
+          "Node.js",
+          "Spark",
+          "Kubernetes",
+          "Flask",
+          "Linux",
+          "Django",
+          "Rust"
+        ],
+        "projects": [
+          {
+            "title": "Stock Sentiment Tracker",
+            "description": "Scrapes financial news, scores sentiment with a fine-tuned transformer and plots it against prices.",
+            "technologies": [
+              "Python",
+              "Hugging Face",
+              "Pandas"
+            ]
+          },
+          {
+            "title": "Distributed Key-Value Store",
+            "description": "A Raft-replicated key-value store with leader election and log compaction.",
+            "technologies": [
+              "Go",
+              "gRPC"
+            ]
+          }
+        ],
+        "experience": [
+          {
+            "company": "Brightwave Analytics",
+            "role": "Data Science Intern",
+            "duration": "Jan 2027 - Apr 2027",
+            "description": "Built churn models and automated weekly reporting pipelines."
+          },
+          {
+            "company": "Department of Computer Science, Lakeview University",
+            "role": "Teaching Assistant",
+            "duration": "Aug 2027 - Nov 2027",
+            "description": "Ran weekly labs for an introductory programming course."
+          }
+        ],
+        "positions_of_responsibility": [
+          {
+            "organization": "Robotics Society",
+            "role": "Core Member",
+            "duration": "2025 - 2026"
+          }
+        ]
+      }
+    },
+    {
+      "id": "resume_02",
+      "layout": "two_column",
+      "cases": "no-experience",
+      "text_coverage": 1.0,
+      "latency_s": 4.07,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Kiran Pillai",
+        "email": "kiran.pillai@example.com",
+        "phone": "+91 9473294770",
+        "education": [
+          {
+            "institution": "Ridgeway College of Engineering",
+            "degree": "M.Tech in Data Science",
+            "year": "2023 - 2027",
+            "cgpa": "8.79"
+          }
+        ],
+        "skills": [
+          "Next.js",
+          "Spark",
+          "TensorFlow",
+          "Linux",
+          "Django",
+          "TypeScript"
+        ],
+        "projects": [
+          {
+            "title": "Smart Parking Detector",
+            "description": "Detects free parking spots from CCTV frames using a YOLO-based model and serves counts to a web dashboard.",
+            "technologies": [
+              "Python",
+              "PyTorch",
+              "OpenCV",
+              "FastAPI"
+            ]
+          },
+          {
+            "title": "Resume Keyword Matcher",
+            "description": "Ranks resumes against job descriptions using TF-IDF and embeddings.",
+            "technologies": [
+              "Python",
+              "FastAPI",
+              "scikit-learn"
+            ]
+          },
+          {
+            "title": "Drone Path Planner",
+            "description": "Plans collision-free paths for multiple drones using A* and velocity obstacles.",
+            "technologies": [
+              "C++",
+              "ROS"
+            ]
+          }
+        ],
+        "experience": [],
+        "positions_of_responsibility": [
+          {
+            "organization": "Entrepreneurship Cell",
+            "role": "Volunteer",
+            "duration": "2024 - 2025"
+          }
+        ]
+      }
+    },
+    {
+      "id": "resume_03",
+      "layout": "compact",
+      "cases": "club-heavy,alt-headings",
+      "text_coverage": 1.0,
+      "latency_s": 6.79,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Kabir Joshi",
+        "email": "kabir.joshi@example.com",
+        "phone": "+91 9728909716",
+        "education": [
+          {
+            "institution": "Ridgeway College of Engineering",
+            "degree": "B.Tech in Computer Science",
+            "year": "2024 - 2028",
+            "cgpa": "8.19"
+          }
+        ],
+        "skills": [
+          "Spark",
+          "Flask",
+          "NumPy",
+          "React",
+          "PyTorch",
+          "FastAPI",
+          "Node.js",
+          "OpenCV",
+          "Git",
+          "MongoDB"
+        ],
+        "projects": [
+          {
+            "title": "Realtime Chat Server",
+            "description": "WebSocket chat server with rooms, presence and message history.",
+            "technologies": [
+              "Node.js",
+              "Redis",
+              "Docker"
+            ]
+          },
+          {
+            "title": "Handwritten Equation Solver",
+            "description": "Recognises handwritten math expressions and solves them step by step.",
+            "technologies": [
+              "Python",
+              "TensorFlow",
+              "SymPy"
+            ]
+          }
+        ],
+        "experience": [
+          {
+            "company": "Kestrel Fintech",
+            "role": "Backend Intern",
+            "duration": "Sep 2027 - Dec 2027",
+            "description": "Migrated payment reconciliation jobs to an event-driven pipeline."
+          }
+        ],
+        "positions_of_responsibility": [
+          {
+            "organization": "Coding Club",
+            "role": "Coordinator",
+            "duration": "2025 - 2026"
+          },
+          {
+            "organization": "Debating Society",
+            "role": "Member",
+            "duration": "2025 - 2026"
+          },
+          {
+            "organization": "Music Club",
+            "role": "Secretary",
+            "duration": "2025 - 2026"
+          },
+          {
+            "organization": "Entrepreneurship Cell",
+            "role": "Volunteer",
+            "duration": "2025 - 2026"
+          }
+        ]
+      }
+    },
+    {
+      "id": "resume_04",
+      "layout": "table",
+      "cases": "long",
+      "text_coverage": 1.0,
+      "latency_s": 2.93,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Priya Bhat",
+        "email": "priya.bhat@example.com",
+        "phone": "+91 9617665009",
+        "education": [
+          {
+            "institution": "Northfield Institute of Technology",
+            "degree": "B.Sc. in Mathematics and Computing",
+            "year": "2022 - 2026",
+            "cgpa": "8.89"
+          }
+        ],
+        "skills": [
+          "PyTorch",
+          "Next.js",
+          "NumPy",
+          "Redis",
+          "TensorFlow",
+          "OpenCV",
+          "MongoDB",
+          "React",
+          "Flask",
+          "Linux"
+        ],
+        "projects": [
+          {
+            "title": "Crop Disease Classifier",
+            "description": "Classifies leaf images into 12 disease classes and suggests treatments.",
+            "technologies": [
+              "Python",
+              "PyTorch",
+              "Flask"
+            ]
+          },
+          {
+            "title": "Compiler for Mini-C",
+            "description": "A compiler for a subset of C that emits x86-64 assembly, with register allocation.",
+            "technologies": [
+              "C++",
+              "LLVM"
+            ]
+          },
+          {
+            "title": "Movie Recommender",
+            "description": "Hybrid recommender combining matrix factorisation with content features.",
+            "technologies": [
+              "Python",
+              "scikit-learn",
+              "Spark"
+            ]
+          },
+          {
+            "title": "Smart Parking Detector",
+            "description": "Detects free parking spots from CCTV frames using a YOLO-based model and serves counts to a web dashboard.",
+            "technologies": [
+              "Python",
+              "PyTorch",
+              "OpenCV",
+              "FastAPI"
+            ]
+          },
+          {
+            "title": "Fake News Detector",
+            "description": "Classifies news articles with a BiLSTM and explains predictions with attention maps.",
+            "technologies": [
+              "Python",
+              "TensorFlow"
+            ]
+          },
+          {
+            "title": "Stock Sentiment Tracker",
+            "description": "Scrapes financial news, scores sentiment with a fine-tuned transformer and plots it against prices.",
+            "technologies": [
+              "Python",
+              "Hugging Face",
+              "Pandas"
+            ]
+          }
+        ],
+        "experience": [
+          {
+            "company": "Vision Lab, Northfield Institute of Technology",
+            "role": "Research Assistant",
+            "duration": "Jun 2025 - Jul 2025",
+            "description": "Worked on self-supervised pretraining for medical images."
+          },
+          {
+            "company": "Department of Computer Science, Lakeview University",
+            "role": "Teaching Assistant",
+            "duration": "May 2025 - Aug 2025",
+            "description": "Ran weekly labs for an introductory programming course."
+          }
+        ],
+        "positions_of_responsibility": [
+          {
+            "organization": "Entrepreneurship Cell",
+            "role": "Volunteer",
+            "duration": "2023 - 2024"
+          }
+        ]
+      }
+    },
+    {
+      "id": "resume_05",
+      "layout": "classic",
+      "cases": "standard",
+      "text_coverage": 1.0,
+      "latency_s": 4.51,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Rahul Das",
+        "email": "rahul.das@example.com",
+        "phone": "+91 9967539665",
+        "education": [
+          {
+            "institution": "Eastbrook Technical University",
+            "degree": "B.Tech in Computer Science",
+            "year": "2023 - 2027",
+            "cgpa": "9.33"
+          },
+          {
+            "institution": "Greenwood Senior Secondary School",
+            "degree": "Class XII (CBSE)",
+            "year": "2023",
+            "cgpa": null
+          }
+        ],
+        "skills": [
+          "Docker",
+          "Git",
+          "React",
+          "PyTorch",
+          "Django",
+          "JavaScript",
+          "FastAPI",
+          "Flask",
+          "Java",
+          "OpenCV",
+          "Redis"
+        ],
+        "projects": [
+          {
+            "title": "Distributed Key-Value Store",
+            "description": "A Raft-replicated key-value store with leader election and log compaction.",
+            "technologies": [
+              "Go",
+              "gRPC"
+            ]
+          },
+          {
+            "title": "Crop Disease Classifier",
+            "description": "Classifies leaf images into 12 disease classes and suggests treatments.",
+            "technologies": [
+              "Python",
+              "PyTorch",
+              "Flask"
+            ]
+          },
+          {
+            "title": "Library Management System",
+            "description": "Desktop app for issuing, returning and reserving books with fine calculation.",
+            "technologies": [
+              "Java",
+              "MySQL"
+            ]
+          }
+        ],
+        "experience": [
+          {
+            "company": "Department of Computer Science, Lakeview University",
+            "role": "Teaching Assistant",
+            "duration": "Jan 2026 - Feb 2026",
+            "description": "Ran weekly labs for an introductory programming course."
+          }
+        ],
+        "positions_of_responsibility": []
+      }
+    },
+    {
+      "id": "resume_06",
+      "layout": "two_column",
+      "cases": "alt-headings",
+      "text_coverage": 1.0,
+      "latency_s": 7.35,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Omar Sethi",
+        "email": "omar.sethi@example.com",
+        "phone": "+91 9755126092",
+        "education": [
+          {
+            "institution": "Lakeview University",
+            "degree": "B.Tech in Computer Science",
+            "year": "2022 - 2026",
+            "cgpa": "8.74"
+          }
+        ],
+        "skills": [
+          "Redis",
+          "AWS",
+          "MongoDB",
+          "Pandas",
+          "TypeScript",
+          "Python",
+          "scikit-learn",
+          "Spark"
+        ],
+        "projects": [
+          {
+            "title": "Handwritten Equation Solver",
+            "description": "Recognises handwritten math expressions and solves them step by step.",
+            "technologies": [
+              "Python",
+              "TensorFlow",
+              "SymPy"
+            ]
+          },
+          {
+            "title": "Realtime Chat Server",
+            "description": "WebSocket chat server with rooms, presence and message history.",
+            "technologies": [
+              "Node.js",
+              "Redis",
+              "Docker"
+            ]
+          },
+          {
+            "title": "Portfolio Optimiser",
+            "description": "Mean-variance optimiser with transaction costs and a rolling backtest.",
+            "technologies": [
+              "Python",
+              "CVXPY",
+              "NumPy"
+            ]
+          }
+        ],
+        "experience": [
+          {
+            "company": "Vision Lab, Northfield Institute of Technology",
+            "role": "Research Assistant",
+            "duration": "Sep 2025 - Nov 2025",
+            "description": "Worked on self-supervised pretraining for medical images."
+          }
+        ],
+        "positions_of_responsibility": []
+      }
+    },
+    {
+      "id": "resume_07",
+      "layout": "compact",
+      "cases": "no-experience",
+      "text_coverage": 1.0,
+      "latency_s": 0.98,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Leela Rao",
+        "email": "leela.rao@example.com",
+        "phone": "+91 9245326801",
+        "education": [
+          {
+            "institution": "Coastal Institute of Science",
+            "degree": "M.Tech in Data Science",
+            "year": "2024 - 2028",
+            "cgpa": "8.15"
+          }
+        ],
+        "skills": [
+          "Git",
+          "Go",
+          "NumPy",
+          "Python",
+          "SQL",
+          "Linux",
+          "Java",
+          "C++",
+          "Pandas",
+          "MongoDB"
+        ],
+        "projects": [
+          {
+            "title": "Smart Parking Detector",
+            "description": "Detects free parking spots from CCTV frames using a YOLO-based model and serves counts to a web dashboard.",
+            "technologies": [
+              "Python",
+              "PyTorch",
+              "OpenCV",
+              "FastAPI"
+            ]
+          },
+          {
+            "title": "Drone Path Planner",
+            "description": "Plans collision-free paths for multiple drones using A* and velocity obstacles.",
+            "technologies": [
+              "C++",
+              "ROS"
+            ]
+          }
+        ],
+        "experience": [],
+        "positions_of_responsibility": [
+          {
+            "organization": "Annual Tech Fest",
+            "role": "Events Head",
+            "duration": "2025 - 2026"
+          }
+        ]
+      }
+    },
+    {
+      "id": "resume_08",
+      "layout": "table",
+      "cases": "club-heavy",
+      "text_coverage": 1.0,
+      "latency_s": 1.7,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Niharika Kapoor",
+        "email": "niharika.kapoor@example.com",
+        "phone": "+91 9450085734",
+        "education": [
+          {
+            "institution": "Ridgeway College of Engineering",
+            "degree": "B.Sc. in Mathematics and Computing",
+            "year": "2022 - 2026",
+            "cgpa": "8.60"
+          }
+        ],
+        "skills": [
+          "Node.js",
+          "React",
+          "Go",
+          "FastAPI",
+          "PostgreSQL",
+          "scikit-learn",
+          "Django"
+        ],
+        "projects": [
+          {
+            "title": "Stock Sentiment Tracker",
+            "description": "Scrapes financial news, scores sentiment with a fine-tuned transformer and plots it against prices.",
+            "technologies": [
+              "Python",
+              "Hugging Face",
+              "Pandas"
+            ]
+          },
+          {
+            "title": "Weather Station Dashboard",
+            "description": "Collects sensor data from an ESP32 station and shows live charts.",
+            "technologies": [
+              "C",
+              "JavaScript",
+              "InfluxDB"
+            ]
+          }
+        ],
+        "experience": [
+          {
+            "company": "Orbital Systems",
+            "role": "Software Engineering Intern",
+            "duration": "Mar 2025 - Apr 2025",
+            "description": "Implemented REST endpoints and cut p95 latency of the search service."
+          }
+        ],
+        "positions_of_responsibility": [
+          {
+            "organization": "Debating Society",
+            "role": "Member",
+            "duration": "2023 - 2024"
+          },
+          {
+            "organization": "Music Club",
+            "role": "Secretary",
+            "duration": "2023 - 2024"
+          },
+          {
+            "organization": "Coding Club",
+            "role": "Coordinator",
+            "duration": "2023 - 2024"
+          },
+          {
+            "organization": "Entrepreneurship Cell",
+            "role": "Volunteer",
+            "duration": "2023 - 2024"
+          }
+        ]
+      }
+    },
+    {
+      "id": "resume_09",
+      "layout": "classic",
+      "cases": "alt-headings",
+      "text_coverage": 1.0,
+      "latency_s": 7.86,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Vikram Das",
+        "email": "vikram.das@example.com",
+        "phone": "+91 9863371907",
+        "education": [
+          {
+            "institution": "Northfield Institute of Technology",
+            "degree": "B.Tech in Artificial Intelligence",
+            "year": "2024 - 2028",
+            "cgpa": "8.81"
+          },
+          {
+            "institution": "Riverside Academy",
+            "degree": "Class XII (CBSE)",
+            "year": "2024",
+            "cgpa": null
+          }
+        ],
+        "skills": [
+          "Redis",
+          "OpenCV",
+          "JavaScript",
+          "NumPy",
+          "PyTorch",
+          "FastAPI",
+          "Next.js"
+        ],
+        "projects": [
+          {
+            "title": "Stock Sentiment Tracker",
+            "description": "Scrapes financial news, scores sentiment with a fine-tuned transformer and plots it against prices.",
+            "technologies": [
+              "Python",
+              "Hugging Face",
+              "Pandas"
+            ]
+          },
+          {
+            "title": "Weather Station Dashboard",
+            "description": "Collects sensor data from an ESP32 station and shows live charts.",
+            "technologies": [
+              "C",
+              "JavaScript",
+              "InfluxDB"
+            ]
+          },
+          {
+            "title": "Compiler for Mini-C",
+            "description": "A compiler for a subset of C that emits x86-64 assembly, with register allocation.",
+            "technologies": [
+              "C++",
+              "LLVM"
+            ]
+          }
+        ],
+        "experience": [
+          {
+            "company": "Nimbus Labs",
+            "role": "Machine Learning Intern",
+            "duration": "Mar 2027 - May 2027",
+            "description": "Trained image classifiers and set up experiment tracking."
+          }
+        ],
+        "positions_of_responsibility": [
+          {
+            "organization": "Entrepreneurship Cell",
+            "role": "Volunteer",
+            "duration": "2025 - 2026"
+          }
+        ]
+      }
+    },
+    {
+      "id": "resume_10",
+      "layout": "two_column",
+      "cases": "standard",
+      "text_coverage": 1.0,
+      "latency_s": 4.27,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Leela Desai",
+        "email": "leela.desai@example.com",
+        "phone": "+91 9602189461",
+        "education": [
+          {
+            "institution": "Coastal Institute of Science",
+            "degree": "M.Tech in Data Science",
+            "year": "2022 - 2026",
+            "cgpa": "8.35"
+          },
+          {
+            "institution": "Riverside Academy",
+            "degree": "Class XII (CBSE)",
+            "year": "2022",
+            "cgpa": null
+          }
+        ],
+        "skills": [
+          "Linux",
+          "SQL",
+          "Go",
+          "Rust",
+          "Python",
+          "Java",
+          "Django",
+          "MongoDB"
+        ],
+        "projects": [
+          {
+            "title": "Library Management System",
+            "description": "Desktop app for issuing, returning and reserving books with fine calculation.",
+            "technologies": [
+              "Java",
+              "MySQL"
+            ]
+          },
+          {
+            "title": "Expense Splitter",
+            "description": "Mobile-friendly app that tracks shared expenses and minimises the number of settlements.",
+            "technologies": [
+              "TypeScript",
+              "Next.js",
+              "PostgreSQL"
+            ]
+          },
+          {
+            "title": "Smart Parking Detector",
+            "description": "Detects free parking spots from CCTV frames using a YOLO-based model and serves counts to a web dashboard.",
+            "technologies": [
+              "Python",
+              "PyTorch",
+              "OpenCV",
+              "FastAPI"
+            ]
+          }
+        ],
+        "experience": [
+          {
+            "company": "Orbital Systems",
+            "role": "Software Engineering Intern",
+            "duration": "Sep 2025 - Dec 2025",
+            "description": "Implemented REST endpoints and cut p95 latency of the search service."
+          },
+          {
+            "company": "Nimbus Labs",
+            "role": "Machine Learning Intern",
+            "duration": "Sep 2025 - Oct 2025",
+            "description": "Trained image classifiers and set up experiment tracking."
+          }
+        ],
+        "positions_of_responsibility": []
+      }
+    },
+    {
+      "id": "resume_11",
+      "layout": "compact",
+      "cases": "long",
+      "text_coverage": 1.0,
+      "latency_s": 9.02,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Aditi Pillai",
+        "email": "aditi.pillai@example.com",
+        "phone": "+91 9696785442",
+        "education": [
+          {
+            "institution": "Silverpine Institute of Technology",
+            "degree": "B.Tech in Artificial Intelligence",
+            "year": "2024 - 2028",
+            "cgpa": "8.60"
+          },
+          {
+            "institution": "Riverside Academy",
+            "degree": "Class XII (CBSE)",
+            "year": "2024",
+            "cgpa": null
+          }
+        ],
+        "skills": [
+          "SQL",
+          "Git",
+          "PyTorch",
+          "Spark",
+          "FastAPI",
+          "JavaScript",
+          "OpenCV"
+        ],
+        "projects": [
+          {
+            "title": "Resume Keyword Matcher",
+            "description": "Ranks resumes against job descriptions using TF-IDF and embeddings.",
+            "technologies": [
+              "Python",
+              "FastAPI",
+              "scikit-learn"
+            ]
+          },
+          {
+            "title": "Expense Splitter",
+            "description": "Mobile-friendly app that tracks shared expenses and minimises the number of settlements.",
+            "technologies": [
+              "TypeScript",
+              "Next.js",
+              "PostgreSQL"
+            ]
+          },
+          {
+            "title": "Distributed Key-Value Store",
+            "description": "A Raft-replicated key-value store with leader election and log compaction.",
+            "technologies": [
+              "Go",
+              "gRPC"
+            ]
+          },
+          {
+            "title": "Movie Recommender",
+            "description": "Hybrid recommender combining matrix factorisation with content features.",
+            "technologies": [
+              "Python",
+              "scikit-learn",
+              "Spark"
+            ]
+          },
+          {
+            "title": "Drone Path Planner",
+            "description": "Plans collision-free paths for multiple drones using A* and velocity obstacles.",
+            "technologies": [
+              "C++",
+              "ROS"
+            ]
+          }
+        ],
+        "experience": [
+          {
+            "company": "Vision Lab, Northfield Institute of Technology",
+            "role": "Research Assistant",
+            "duration": "May 2027 - Jul 2027",
+            "description": "Worked on self-supervised pretraining for medical images."
+          },
+          {
+            "company": "Brightwave Analytics",
+            "role": "Data Science Intern",
+            "duration": "Mar 2027 - May 2027",
+            "description": "Built churn models and automated weekly reporting pipelines."
+          }
+        ],
+        "positions_of_responsibility": [
+          {
+            "organization": "Coding Club",
+            "role": "Coordinator",
+            "duration": "2025 - 2026"
+          }
+        ]
+      }
+    },
+    {
+      "id": "resume_12",
+      "layout": "table",
+      "cases": "no-experience,alt-headings",
+      "text_coverage": 1.0,
+      "latency_s": 1.43,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Aarav Reddy",
+        "email": "aarav.reddy@example.com",
+        "phone": "+91 9934060420",
+        "education": [
+          {
+            "institution": "Ridgeway College of Engineering",
+            "degree": "B.Tech in Computer Science",
+            "year": "2023 - 2027",
+            "cgpa": "7.16"
+          },
+          {
+            "institution": "Hillcrest Public School",
+            "degree": "Class XII (CBSE)",
+            "year": "2023",
+            "cgpa": "86%"
+          }
+        ],
+        "skills": [
+          "Redis",
+          "Next.js",
+          "Node.js",
+          "Pandas",
+          "scikit-learn",
+          "Django"
+        ],
+        "projects": [
+          {
+            "title": "Weather Station Dashboard",
+            "description": "Collects sensor data from an ESP32 station and shows live charts.",
+            "technologies": [
+              "C",
+              "JavaScript",
+              "InfluxDB"
+            ]
+          },
+          {
+            "title": "Traffic Signal Optimiser",
+            "description": "Reinforcement-learning agent that schedules signals in a SUMO traffic simulation.",
+            "technologies": [
+              "Python",
+              "PyTorch",
+              "SUMO"
+            ]
+          }
+        ],
+        "experience": [],
+        "positions_of_responsibility": [
+          {
+            "organization": "Robotics Society",
+            "role": "Core Member",
+            "duration": "2024 - 2025"
+          },
+          {
+            "organization": "Music Club",
+            "role": "Secretary",
+            "duration": "2024 - 2025"
+          }
+        ]
+      }
+    },
+    {
+      "id": "resume_13",
+      "layout": "classic",
+      "cases": "club-heavy",
+      "text_coverage": 1.0,
+      "latency_s": 4.65,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Omar Reddy",
+        "email": "omar.reddy@example.com",
+        "phone": "+91 9825762789",
+        "education": [
+          {
+            "institution": "Silverpine Institute of Technology",
+            "degree": "B.E. in Electronics and Communication",
+            "year": "2022 - 2026",
+            "cgpa": "9.41"
+          }
+        ],
+        "skills": [
+          "NumPy",
+          "TensorFlow",
+          "Linux",
+          "Pandas",
+          "C++",
+          "Kubernetes",
+          "Docker",
+          "FastAPI"
+        ],
+        "projects": [
+          {
+            "title": "Compiler for Mini-C",
+            "description": "A compiler for a subset of C that emits x86-64 assembly, with register allocation.",
+            "technologies": [
+              "C++",
+              "LLVM"
+            ]
+          },
+          {
+            "title": "Traffic Signal Optimiser",
+            "description": "Reinforcement-learning agent that schedules signals in a SUMO traffic simulation.",
+            "technologies": [
+              "Python",
+              "PyTorch",
+              "SUMO"
+            ]
+          }
+        ],
+        "experience": [
+          {
+            "company": "Kestrel Fintech",
+            "role": "Backend Intern",
+            "duration": "May 2025 - Jul 2025",
+            "description": "Migrated payment reconciliation jobs to an event-driven pipeline."
+          },
+          {
+            "company": "Brightwave Analytics",
+            "role": "Data Science Intern",
+            "duration": "Jun 2025 - Sep 2025",
+            "description": "Built churn models and automated weekly reporting pipelines."
+          }
+        ],
+        "positions_of_responsibility": [
+          {
+            "organization": "Coding Club",
+            "role": "Coordinator",
+            "duration": "2023 - 2024"
+          },
+          {
+            "organization": "Music Club",
+            "role": "Secretary",
+            "duration": "2023 - 2024"
+          },
+          {
+            "organization": "Annual Tech Fest",
+            "role": "Events Head",
+            "duration": "2023 - 2024"
+          },
+          {
+            "organization": "Robotics Society",
+            "role": "Core Member",
+            "duration": "2023 - 2024"
+          }
+        ]
+      }
+    },
+    {
+      "id": "resume_14",
+      "layout": "two_column",
+      "cases": "standard",
+      "text_coverage": 1.0,
+      "latency_s": 1.25,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Zoya Iyer",
+        "email": "zoya.iyer@example.com",
+        "phone": "+91 9874896094",
+        "education": [
+          {
+            "institution": "Lakeview University",
+            "degree": "M.Tech in Data Science",
+            "year": "2022 - 2026",
+            "cgpa": "7.34"
+          },
+          {
+            "institution": "Riverside Academy",
+            "degree": "Class XII (CBSE)",
+            "year": "2022",
+            "cgpa": null
+          }
+        ],
+        "skills": [
+          "MongoDB",
+          "Spark",
+          "TensorFlow",
+          "Python",
+          "FastAPI",
+          "Node.js",
+          "TypeScript",
+          "Pandas",
+          "AWS",
+          "NumPy"
+        ],
+        "projects": [
+          {
+            "title": "Realtime Chat Server",
+            "description": "WebSocket chat server with rooms, presence and message history.",
+            "technologies": [
+              "Node.js",
+              "Redis",
+              "Docker"
+            ]
+          },
+          {
+            "title": "Library Management System",
+            "description": "Desktop app for issuing, returning and reserving books with fine calculation.",
+            "technologies": [
+              "Java",
+              "MySQL"
+            ]
+          },
+          {
+            "title": "Code Snippet Search",
+            "description": "Semantic search over code snippets using sentence embeddings and a vector index.",
+            "technologies": [
+              "Python",
+              "FAISS",
+              "FastAPI"
+            ]
+          }
+        ],
+        "experience": [
+          {
+            "company": "Orbital Systems",
+            "role": "Software Engineering Intern",
+            "duration": "Sep 2025 - Oct 2025",
+            "description": "Implemented REST endpoints and cut p95 latency of the search service."
+          }
+        ],
+        "positions_of_responsibility": [
+          {
+            "organization": "Debating Society",
+            "role": "Member",
+            "duration": "2023 - 2024"
+          },
+          {
+            "organization": "Music Club",
+            "role": "Secretary",
+            "duration": "2023 - 2024"
+          }
+        ]
+      }
+    },
+    {
+      "id": "resume_15",
+      "layout": "compact",
+      "cases": "alt-headings",
+      "text_coverage": 1.0,
+      "latency_s": 1.37,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Zoya Joshi",
+        "email": "zoya.joshi@example.com",
+        "phone": "+91 9373776576",
+        "education": [
+          {
+            "institution": "Lakeview University",
+            "degree": "B.Tech in Computer Science",
+            "year": "2022 - 2026",
+            "cgpa": "7.05"
+          },
+          {
+            "institution": "Hillcrest Public School",
+            "degree": "Class XII (CBSE)",
+            "year": "2022",
+            "cgpa": null
+          }
+        ],
+        "skills": [
+          "TypeScript",
+          "MongoDB",
+          "Node.js",
+          "Java",
+          "JavaScript",
+          "Next.js",
+          "C++",
+          "OpenCV"
+        ],
+        "projects": [
+          {
+            "title": "Traffic Signal Optimiser",
+            "description": "Reinforcement-learning agent that schedules signals in a SUMO traffic simulation.",
+            "technologies": [
+              "Python",
+              "PyTorch",
+              "SUMO"
+            ]
+          },
+          {
+            "title": "Drone Path Planner",
+            "description": "Plans collision-free paths for multiple drones using A* and velocity obstacles.",
+            "technologies": [
+              "C++",
+              "ROS"
+            ]
+          },
+          {
+            "title": "Code Snippet Search",
+            "description": "Semantic search over code snippets using sentence embeddings and a vector index.",
+            "technologies": [
+              "Python",
+              "FAISS",
+              "FastAPI"
+            ]
+          }
+        ],
+        "experience": [
+          {
+            "company": "Kestrel Fintech",
+            "role": "Backend Intern",
+            "duration": "Jan 2025 - Apr 2025",
+            "description": "Migrated payment reconciliation jobs to an event-driven pipeline."
+          }
+        ],
+        "positions_of_responsibility": []
+      }
+    },
+    {
+      "id": "resume_16",
+      "layout": "table",
+      "cases": "standard",
+      "text_coverage": 1.0,
+      "latency_s": 11.2,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Priya Iyer",
+        "email": "priya.iyer@example.com",
+        "phone": "+91 9338197458",
+        "education": [
+          {
+            "institution": "Eastbrook Technical University",
+            "degree": "B.Tech in Artificial Intelligence",
+            "year": "2024 - 2028",
+            "cgpa": "9.60"
+          }
+        ],
+        "skills": [
+          "Docker",
+          "Pandas",
+          "Git",
+          "Rust",
+          "Next.js",
+          "PyTorch",
+          "scikit-learn",
+          "Go",
+          "OpenCV"
+        ],
+        "projects": [
+          {
+            "title": "Fake News Detector",
+            "description": "Classifies news articles with a BiLSTM and explains predictions with attention maps.",
+            "technologies": [
+              "Python",
+              "TensorFlow"
+            ]
+          },
+          {
+            "title": "Code Snippet Search",
+            "description": "Semantic search over code snippets using sentence embeddings and a vector index.",
+            "technologies": [
+              "Python",
+              "FAISS",
+              "FastAPI"
+            ]
+          },
+          {
+            "title": "Portfolio Optimiser",
+            "description": "Mean-variance optimiser with transaction costs and a rolling backtest.",
+            "technologies": [
+              "Python",
+              "CVXPY",
+              "NumPy"
+            ]
+          }
+        ],
+        "experience": [
+          {
+            "company": "Orbital Systems",
+            "role": "Software Engineering Intern",
+            "duration": "Jul 2027 - Aug 2027",
+            "description": "Implemented REST endpoints and cut p95 latency of the search service."
+          },
+          {
+            "company": "Kestrel Fintech",
+            "role": "Backend Intern",
+            "duration": "Aug 2027 - Sep 2027",
+            "description": "Migrated payment reconciliation jobs to an event-driven pipeline."
+          }
+        ],
+        "positions_of_responsibility": [
+          {
+            "organization": "Placement Cell",
+            "role": "Student Coordinator",
+            "duration": "2025 - 2026"
+          }
+        ]
+      }
+    },
+    {
+      "id": "resume_17",
+      "layout": "classic",
+      "cases": "no-experience",
+      "text_coverage": 1.0,
+      "latency_s": 8.95,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Rahul Reddy",
+        "email": "rahul.reddy@example.com",
+        "phone": "+91 9954018130",
+        "education": [
+          {
+            "institution": "Silverpine Institute of Technology",
+            "degree": "B.Tech in Artificial Intelligence",
+            "year": "2022 - 2026",
+            "cgpa": "7.24"
+          },
+          {
+            "institution": "Riverside Academy",
+            "degree": "Class XII (CBSE)",
+            "year": "2022",
+            "cgpa": null
+          }
+        ],
+        "skills": [
+          "Docker",
+          "Kubernetes",
+          "SQL",
+          "Python",
+          "Next.js",
+          "Go",
+          "Spark"
+        ],
+        "projects": [
+          {
+            "title": "Campus Lost and Found",
+            "description": "A web app where students post lost items and get matched with found reports by image similarity.",
+            "technologies": [
+              "React",
+              "Node.js",
+              "MongoDB"
+            ]
+          },
+          {
+            "title": "Weather Station Dashboard",
+            "description": "Collects sensor data from an ESP32 station and shows live charts.",
+            "technologies": [
+              "C",
+              "JavaScript",
+              "InfluxDB"
+            ]
+          },
+          {
+            "title": "Drone Path Planner",
+            "description": "Plans collision-free paths for multiple drones using A* and velocity obstacles.",
+            "technologies": [
+              "C++",
+              "ROS"
+            ]
+          }
+        ],
+        "experience": [],
+        "positions_of_responsibility": [
+          {
+            "organization": "Music Club",
+            "role": "Secretary",
+            "duration": "2023 - 2024"
+          },
+          {
+            "organization": "Debating Society",
+            "role": "Member",
+            "duration": "2023 - 2024"
+          }
+        ]
+      }
+    },
+    {
+      "id": "resume_18",
+      "layout": "two_column",
+      "cases": "long,club-heavy,alt-headings",
+      "text_coverage": 1.0,
+      "latency_s": 1.93,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Tara Kulkarni",
+        "email": "tara.kulkarni@example.com",
+        "phone": "+91 9191844356",
+        "education": [
+          {
+            "institution": "Silverpine Institute of Technology",
+            "degree": "B.Sc. in Mathematics and Computing",
+            "year": "2022 - 2026",
+            "cgpa": "7.93"
+          },
+          {
+            "institution": "Greenwood Senior Secondary School",
+            "degree": "Class XII (CBSE)",
+            "year": "2022",
+            "cgpa": null
+          }
+        ],
+        "skills": [
+          "Redis",
+          "Git",
+          "Go",
+          "JavaScript",
+          "TensorFlow",
+          "AWS",
+          "Next.js",
+          "Kubernetes",
+          "Pandas",
+          "TypeScript"
+        ],
+        "projects": [
+          {
+            "title": "Crop Disease Classifier",
+            "description": "Classifies leaf images into 12 disease classes and suggests treatments.",
+            "technologies": [
+              "Python",
+              "PyTorch",
+              "Flask"
+            ]
+          },
+          {
+            "title": "Smart Parking Detector",
+            "description": "Detects free parking spots from CCTV frames using a YOLO-based model and serves counts to a web dashboard.",
+            "technologies": [
+              "Python",
+              "PyTorch",
+              "OpenCV",
+              "FastAPI"
+            ]
+          },
+          {
+            "title": "Portfolio Optimiser",
+            "description": "Mean-variance optimiser with transaction costs and a rolling backtest.",
+            "technologies": [
+              "Python",
+              "CVXPY",
+              "NumPy"
+            ]
+          },
+          {
+            "title": "Code Snippet Search",
+            "description": "Semantic search over code snippets using sentence embeddings and a vector index.",
+            "technologies": [
+              "Python",
+              "FAISS",
+              "FastAPI"
+            ]
+          },
+          {
+            "title": "Expense Splitter",
+            "description": "Mobile-friendly app that tracks shared expenses and minimises the number of settlements.",
+            "technologies": [
+              "TypeScript",
+              "Next.js",
+              "PostgreSQL"
+            ]
+          },
+          {
+            "title": "Weather Station Dashboard",
+            "description": "Collects sensor data from an ESP32 station and shows live charts.",
+            "technologies": [
+              "C",
+              "JavaScript",
+              "InfluxDB"
+            ]
+          }
+        ],
+        "experience": [
+          {
+            "company": "Kestrel Fintech",
+            "role": "Backend Intern",
+            "duration": "Sep 2025 - Oct 2025",
+            "description": "Migrated payment reconciliation jobs to an event-driven pipeline."
+          }
+        ],
+        "positions_of_responsibility": [
+          {
+            "organization": "Robotics Society",
+            "role": "Core Member",
+            "duration": "2023 - 2024"
+          },
+          {
+            "organization": "Annual Tech Fest",
+            "role": "Events Head",
+            "duration": "2023 - 2024"
+          },
+          {
+            "organization": "Music Club",
+            "role": "Secretary",
+            "duration": "2023 - 2024"
+          },
+          {
+            "organization": "Placement Cell",
+            "role": "Student Coordinator",
+            "duration": "2023 - 2024"
+          }
+        ]
+      }
+    },
+    {
+      "id": "resume_19",
+      "layout": "compact",
+      "cases": "standard",
+      "text_coverage": 1.0,
+      "latency_s": 8.07,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Tara Varma",
+        "email": "tara.varma@example.com",
+        "phone": "+91 9225302957",
+        "education": [
+          {
+            "institution": "Silverpine Institute of Technology",
+            "degree": "B.Tech in Computer Science",
+            "year": "2024 - 2028",
+            "cgpa": "9.36"
+          },
+          {
+            "institution": "Hillcrest Public School",
+            "degree": "Class XII (CBSE)",
+            "year": "2024",
+            "cgpa": null
+          }
+        ],
+        "skills": [
+          "TypeScript",
+          "PostgreSQL",
+          "OpenCV",
+          "Rust",
+          "Spark",
+          "SQL",
+          "scikit-learn",
+          "Flask",
+          "Kubernetes",
+          "Java"
+        ],
+        "projects": [
+          {
+            "title": "Movie Recommender",
+            "description": "Hybrid recommender combining matrix factorisation with content features.",
+            "technologies": [
+              "Python",
+              "scikit-learn",
+              "Spark"
+            ]
+          },
+          {
+            "title": "Compiler for Mini-C",
+            "description": "A compiler for a subset of C that emits x86-64 assembly, with register allocation.",
+            "technologies": [
+              "C++",
+              "LLVM"
+            ]
+          },
+          {
+            "title": "Distributed Key-Value Store",
+            "description": "A Raft-replicated key-value store with leader election and log compaction.",
+            "technologies": [
+              "Go",
+              "gRPC"
+            ]
+          }
+        ],
+        "experience": [
+          {
+            "company": "Department of Computer Science, Lakeview University",
+            "role": "Teaching Assistant",
+            "duration": "Feb 2027 - May 2027",
+            "description": "Ran weekly labs for an introductory programming course."
+          },
+          {
+            "company": "Kestrel Fintech",
+            "role": "Backend Intern",
+            "duration": "Sep 2027 - Oct 2027",
+            "description": "Migrated payment reconciliation jobs to an event-driven pipeline."
+          }
+        ],
+        "positions_of_responsibility": [
+          {
+            "organization": "Debating Society",
+            "role": "Member",
+            "duration": "2025 - 2026"
+          }
+        ]
+      }
+    },
+    {
+      "id": "resume_20",
+      "layout": "table",
+      "cases": "standard",
+      "text_coverage": 1.0,
+      "latency_s": 9.84,
+      "projects_f1": 1.0,
+      "skills_f1": 1.0,
+      "misfiled": 0,
+      "prediction": {
+        "name": "Omar Chandra",
+        "email": "omar.chandra@example.com",
+        "phone": "+91 9188636820",
+        "education": [
+          {
+            "institution": "Northfield Institute of Technology",
+            "degree": "B.Sc. in Mathematics and Computing",
+            "year": "2022 - 2026",
+            "cgpa": "9.18"
+          },
+          {
+            "institution": "Riverside Academy",
+            "degree": "Class XII (CBSE)",
+            "year": "2022",
+            "cgpa": "88%"
+          }
+        ],
+        "skills": [
+          "scikit-learn",
+          "FastAPI",
+          "React",
+          "Next.js",
+          "Spark",
+          "AWS",
+          "Redis"
+        ],
+        "projects": [
+          {
+            "title": "Weather Station Dashboard",
+            "description": "Collects sensor data from an ESP32 station and shows live charts.",
+            "technologies": [
+              "C",
+              "JavaScript",
+              "InfluxDB"
+            ]
+          },
+          {
+            "title": "Traffic Signal Optimiser",
+            "description": "Reinforcement-learning agent that schedules signals in a SUMO traffic simulation.",
+            "technologies": [
+              "Python",
+              "PyTorch",
+              "SUMO"
+            ]
+          },
+          {
+            "title": "Expense Splitter",
+            "description": "Mobile-friendly app that tracks shared expenses and minimises the number of settlements.",
+            "technologies": [
+              "TypeScript",
+              "Next.js",
+              "PostgreSQL"
+            ]
+          }
+        ],
+        "experience": [
+          {
+            "company": "Department of Computer Science, Lakeview University",
+            "role": "Teaching Assistant",
+            "duration": "Apr 2025 - Jul 2025",
+            "description": "Ran weekly labs for an introductory programming course."
+          }
+        ],
+        "positions_of_responsibility": [
+          {
+            "organization": "Placement Cell",
+            "role": "Student Coordinator",
+            "duration": "2023 - 2024"
+          }
+        ]
+      }
+    }
+  ]
+}
