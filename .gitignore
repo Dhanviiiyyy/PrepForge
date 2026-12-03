@@ -23,3 +23,4 @@ api/test_upload.ps1
 Thumbs.db
 # Test cache
 .pytest_cache/
+.vscode/
