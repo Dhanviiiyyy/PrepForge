@@ -16,6 +16,7 @@ from __future__ import annotations
 import argparse
 import asyncio
 import json
+import os
 import statistics
 import time
 from pathlib import Path
@@ -81,14 +82,18 @@ async def main() -> None:
     ap.add_argument("--parse-only", action="store_true")
     args = ap.parse_args()
 
-    # Imported here so --parse-only works without an API key.
+    # Load .env before importing app code: app.core.llm builds the Gemini
+    # client at import time and reads GEMINI_API_KEY then.
+    from dotenv import load_dotenv
+    load_dotenv()
+    if args.parse_only and not os.getenv("GEMINI_API_KEY"):
+        # The client refuses to build without a key; parse-only never calls it.
+        os.environ["GEMINI_API_KEY"] = "unused-in-parse-only"
     from app.services.resume_service import ResumeValidationError, extract_text_from_pdf
 
     extract = None
     model = "parse-only"
     if not args.parse_only:
-        from dotenv import load_dotenv
-        load_dotenv()
         from app.services.resume_service import extract_structured_resume as extract
         model = "gemini-2.5-flash"
 
