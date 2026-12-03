@@ -1,7 +1,7 @@
 // frontend/app/grilling/page.tsx
 'use client'
 
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { useRouter } from 'next/navigation'
 import { supabase } from '@/lib/supabase'
 
@@ -32,8 +32,15 @@ export default function GrillingPage() {
   const [loading, setLoading] = useState(true)
   const [submitting, setSubmitting] = useState(false)
   const [error, setError] = useState('')
+  // React may run this effect twice (Strict Mode in dev). Starting a session
+  // twice costs two LLM calls and swaps in a second set of questions after
+  // the first has rendered, so only start it once per page load.
+  const sessionStarted = useRef(false)
 
   useEffect(() => {
+    if (sessionStarted.current) return
+    sessionStarted.current = true
+
     async function startSession() {
       const { data: { session } } = await supabase.auth.getSession()
       if (!session) { router.push('/'); return }
