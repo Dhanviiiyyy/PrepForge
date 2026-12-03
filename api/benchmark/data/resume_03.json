@@ -1,0 +1,75 @@
+{
+  "name": "Kabir Joshi",
+  "email": "kabir.joshi@example.com",
+  "phone": "+91 9728909716",
+  "education": [
+    {
+      "institution": "Ridgeway College of Engineering",
+      "degree": "B.Tech in Computer Science",
+      "year": "2024 - 2028",
+      "cgpa": "8.19"
+    }
+  ],
+  "skills": [
+    "Spark",
+    "Flask",
+    "NumPy",
+    "React",
+    "PyTorch",
+    "FastAPI",
+    "Node.js",
+    "OpenCV",
+    "Git",
+    "MongoDB"
+  ],
+  "projects": [
+    {
+      "title": "Realtime Chat Server",
+      "description": "WebSocket chat server with rooms, presence and message history.",
+      "technologies": [
+        "Node.js",
+        "Redis",
+        "Docker"
+      ]
+    },
+    {
+      "title": "Handwritten Equation Solver",
+      "description": "Recognises handwritten math expressions and solves them step by step.",
+      "technologies": [
+        "Python",
+        "TensorFlow",
+        "SymPy"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Kestrel Fintech",
+      "role": "Backend Intern",
+      "duration": "Sep 2027 - Dec 2027",
+      "description": "Migrated payment reconciliation jobs to an event-driven pipeline."
+    }
+  ],
+  "positions_of_responsibility": [
+    {
+      "organization": "Coding Club",
+      "role": "Coordinator",
+      "duration": "2025 - 2026"
+    },
+    {
+      "organization": "Debating Society",
+      "role": "Member",
+      "duration": "2025 - 2026"
+    },
+    {
+      "organization": "Music Club",
+      "role": "Secretary",
+      "duration": "2025 - 2026"
+    },
+    {
+      "organization": "Entrepreneurship Cell",
+      "role": "Volunteer",
+      "duration": "2025 - 2026"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "name": "Zoya Iyer",
+  "email": "zoya.iyer@example.com",
+  "phone": "+91 9874896094",
+  "education": [
+    {
+      "institution": "Lakeview University",
+      "degree": "M.Tech in Data Science",
+      "year": "2022 - 2026",
+      "cgpa": "7.34"
+    },
+    {
+      "institution": "Riverside Academy",
+      "degree": "Class XII (CBSE)",
+      "year": "2022",
+      "cgpa": "90%"
+    }
+  ],
+  "skills": [
+    "MongoDB",
+    "Spark",
+    "TensorFlow",
+    "Python",
+    "FastAPI",
+    "Node.js",
+    "TypeScript",
+    "Pandas",
+    "AWS",
+    "NumPy"
+  ],
+  "projects": [
+    {
+      "title": "Realtime Chat Server",
+      "description": "WebSocket chat server with rooms, presence and message history.",
+      "technologies": [
+        "Node.js",
+        "Redis",
+        "Docker"
+      ]
+    },
+    {
+      "title": "Library Management System",
+      "description": "Desktop app for issuing, returning and reserving books with fine calculation.",
+      "technologies": [
+        "Java",
+        "MySQL"
+      ]
+    },
+    {
+      "title": "Code Snippet Search",
+      "description": "Semantic search over code snippets using sentence embeddings and a vector index.",
+      "technologies": [
+        "Python",
+        "FAISS",
+        "FastAPI"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Orbital Systems",
+      "role": "Software Engineering Intern",
+      "duration": "Sep 2025 - Oct 2025",
+      "description": "Implemented REST endpoints and cut p95 latency of the search service."
+    }
+  ],
+  "positions_of_responsibility": [
+    {
+      "organization": "Debating Society",
+      "role": "Member",
+      "duration": "2023 - 2024"
+    },
+    {
+      "organization": "Music Club",
+      "role": "Secretary",
+      "duration": "2023 - 2024"
+    }
+  ]
+}

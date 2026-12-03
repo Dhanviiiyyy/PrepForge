@@ -1,0 +1,102 @@
+[
+  {
+    "id": "resume_01",
+    "layout": "classic",
+    "cases": "standard"
+  },
+  {
+    "id": "resume_02",
+    "layout": "two_column",
+    "cases": "no-experience"
+  },
+  {
+    "id": "resume_03",
+    "layout": "compact",
+    "cases": "club-heavy,alt-headings"
+  },
+  {
+    "id": "resume_04",
+    "layout": "table",
+    "cases": "long"
+  },
+  {
+    "id": "resume_05",
+    "layout": "classic",
+    "cases": "standard"
+  },
+  {
+    "id": "resume_06",
+    "layout": "two_column",
+    "cases": "alt-headings"
+  },
+  {
+    "id": "resume_07",
+    "layout": "compact",
+    "cases": "no-experience"
+  },
+  {
+    "id": "resume_08",
+    "layout": "table",
+    "cases": "club-heavy"
+  },
+  {
+    "id": "resume_09",
+    "layout": "classic",
+    "cases": "alt-headings"
+  },
+  {
+    "id": "resume_10",
+    "layout": "two_column",
+    "cases": "standard"
+  },
+  {
+    "id": "resume_11",
+    "layout": "compact",
+    "cases": "long"
+  },
+  {
+    "id": "resume_12",
+    "layout": "table",
+    "cases": "no-experience,alt-headings"
+  },
+  {
+    "id": "resume_13",
+    "layout": "classic",
+    "cases": "club-heavy"
+  },
+  {
+    "id": "resume_14",
+    "layout": "two_column",
+    "cases": "standard"
+  },
+  {
+    "id": "resume_15",
+    "layout": "compact",
+    "cases": "alt-headings"
+  },
+  {
+    "id": "resume_16",
+    "layout": "table",
+    "cases": "standard"
+  },
+  {
+    "id": "resume_17",
+    "layout": "classic",
+    "cases": "no-experience"
+  },
+  {
+    "id": "resume_18",
+    "layout": "two_column",
+    "cases": "long,club-heavy,alt-headings"
+  },
+  {
+    "id": "resume_19",
+    "layout": "compact",
+    "cases": "standard"
+  },
+  {
+    "id": "resume_20",
+    "layout": "table",
+    "cases": "standard"
+  }
+]

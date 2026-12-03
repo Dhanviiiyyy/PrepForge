@@ -1,0 +1,79 @@
+{
+  "name": "Tara Varma",
+  "email": "tara.varma@example.com",
+  "phone": "+91 9225302957",
+  "education": [
+    {
+      "institution": "Silverpine Institute of Technology",
+      "degree": "B.Tech in Computer Science",
+      "year": "2024 - 2028",
+      "cgpa": "9.36"
+    },
+    {
+      "institution": "Hillcrest Public School",
+      "degree": "Class XII (CBSE)",
+      "year": "2024",
+      "cgpa": "88%"
+    }
+  ],
+  "skills": [
+    "TypeScript",
+    "PostgreSQL",
+    "OpenCV",
+    "Rust",
+    "Spark",
+    "SQL",
+    "scikit-learn",
+    "Flask",
+    "Kubernetes",
+    "Java"
+  ],
+  "projects": [
+    {
+      "title": "Movie Recommender",
+      "description": "Hybrid recommender combining matrix factorisation with content features.",
+      "technologies": [
+        "Python",
+        "scikit-learn",
+        "Spark"
+      ]
+    },
+    {
+      "title": "Compiler for Mini-C",
+      "description": "A compiler for a subset of C that emits x86-64 assembly, with register allocation.",
+      "technologies": [
+        "C++",
+        "LLVM"
+      ]
+    },
+    {
+      "title": "Distributed Key-Value Store",
+      "description": "A Raft-replicated key-value store with leader election and log compaction.",
+      "technologies": [
+        "Go",
+        "gRPC"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Department of Computer Science, Lakeview University",
+      "role": "Teaching Assistant",
+      "duration": "Feb 2027 - May 2027",
+      "description": "Ran weekly labs for an introductory programming course."
+    },
+    {
+      "company": "Kestrel Fintech",
+      "role": "Backend Intern",
+      "duration": "Sep 2027 - Oct 2027",
+      "description": "Migrated payment reconciliation jobs to an event-driven pipeline."
+    }
+  ],
+  "positions_of_responsibility": [
+    {
+      "organization": "Debating Society",
+      "role": "Member",
+      "duration": "2025 - 2026"
+    }
+  ]
+}

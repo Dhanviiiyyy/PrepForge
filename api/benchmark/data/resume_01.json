@@ -1,0 +1,65 @@
+{
+  "name": "Ishita Nair",
+  "email": "ishita.nair@example.com",
+  "phone": "+91 9639572182",
+  "education": [
+    {
+      "institution": "Silverpine Institute of Technology",
+      "degree": "B.Tech in Computer Science",
+      "year": "2024 - 2028",
+      "cgpa": "9.48"
+    }
+  ],
+  "skills": [
+    "Next.js",
+    "FastAPI",
+    "Git",
+    "Node.js",
+    "Spark",
+    "Kubernetes",
+    "Flask",
+    "Linux",
+    "Django",
+    "Rust"
+  ],
+  "projects": [
+    {
+      "title": "Stock Sentiment Tracker",
+      "description": "Scrapes financial news, scores sentiment with a fine-tuned transformer and plots it against prices.",
+      "technologies": [
+        "Python",
+        "Hugging Face",
+        "Pandas"
+      ]
+    },
+    {
+      "title": "Distributed Key-Value Store",
+      "description": "A Raft-replicated key-value store with leader election and log compaction.",
+      "technologies": [
+        "Go",
+        "gRPC"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Brightwave Analytics",
+      "role": "Data Science Intern",
+      "duration": "Jan 2027 - Apr 2027",
+      "description": "Built churn models and automated weekly reporting pipelines."
+    },
+    {
+      "company": "Department of Computer Science, Lakeview University",
+      "role": "Teaching Assistant",
+      "duration": "Aug 2027 - Nov 2027",
+      "description": "Ran weekly labs for an introductory programming course."
+    }
+  ],
+  "positions_of_responsibility": [
+    {
+      "organization": "Robotics Society",
+      "role": "Core Member",
+      "duration": "2025 - 2026"
+    }
+  ]
+}

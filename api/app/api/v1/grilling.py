@@ -51,7 +51,7 @@ async def start_grilling_session(
             detail="No projects found in this resume. Upload a resume with projects listed.",
         )
 
-    if project_index >= len(projects):
+    if project_index < 0 or project_index >= len(projects):
         raise HTTPException(
             status_code=400,
             detail=f"project_index {project_index} out of range. Resume has {len(projects)} project(s).",

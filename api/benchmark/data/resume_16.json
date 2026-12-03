@@ -1,0 +1,73 @@
+{
+  "name": "Priya Iyer",
+  "email": "priya.iyer@example.com",
+  "phone": "+91 9338197458",
+  "education": [
+    {
+      "institution": "Eastbrook Technical University",
+      "degree": "B.Tech in Artificial Intelligence",
+      "year": "2024 - 2028",
+      "cgpa": "9.60"
+    }
+  ],
+  "skills": [
+    "Docker",
+    "Pandas",
+    "Git",
+    "Rust",
+    "Next.js",
+    "PyTorch",
+    "scikit-learn",
+    "Go",
+    "OpenCV"
+  ],
+  "projects": [
+    {
+      "title": "Fake News Detector",
+      "description": "Classifies news articles with a BiLSTM and explains predictions with attention maps.",
+      "technologies": [
+        "Python",
+        "TensorFlow"
+      ]
+    },
+    {
+      "title": "Code Snippet Search",
+      "description": "Semantic search over code snippets using sentence embeddings and a vector index.",
+      "technologies": [
+        "Python",
+        "FAISS",
+        "FastAPI"
+      ]
+    },
+    {
+      "title": "Portfolio Optimiser",
+      "description": "Mean-variance optimiser with transaction costs and a rolling backtest.",
+      "technologies": [
+        "Python",
+        "CVXPY",
+        "NumPy"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Orbital Systems",
+      "role": "Software Engineering Intern",
+      "duration": "Jul 2027 - Aug 2027",
+      "description": "Implemented REST endpoints and cut p95 latency of the search service."
+    },
+    {
+      "company": "Kestrel Fintech",
+      "role": "Backend Intern",
+      "duration": "Aug 2027 - Sep 2027",
+      "description": "Migrated payment reconciliation jobs to an event-driven pipeline."
+    }
+  ],
+  "positions_of_responsibility": [
+    {
+      "organization": "Placement Cell",
+      "role": "Student Coordinator",
+      "duration": "2025 - 2026"
+    }
+  ]
+}

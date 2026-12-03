@@ -1,0 +1,94 @@
+{
+  "name": "Aditi Pillai",
+  "email": "aditi.pillai@example.com",
+  "phone": "+91 9696785442",
+  "education": [
+    {
+      "institution": "Silverpine Institute of Technology",
+      "degree": "B.Tech in Artificial Intelligence",
+      "year": "2024 - 2028",
+      "cgpa": "8.60"
+    },
+    {
+      "institution": "Riverside Academy",
+      "degree": "Class XII (CBSE)",
+      "year": "2024",
+      "cgpa": "93%"
+    }
+  ],
+  "skills": [
+    "SQL",
+    "Git",
+    "PyTorch",
+    "Spark",
+    "FastAPI",
+    "JavaScript",
+    "OpenCV"
+  ],
+  "projects": [
+    {
+      "title": "Resume Keyword Matcher",
+      "description": "Ranks resumes against job descriptions using TF-IDF and embeddings.",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "scikit-learn"
+      ]
+    },
+    {
+      "title": "Expense Splitter",
+      "description": "Mobile-friendly app that tracks shared expenses and minimises the number of settlements.",
+      "technologies": [
+        "TypeScript",
+        "Next.js",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "title": "Distributed Key-Value Store",
+      "description": "A Raft-replicated key-value store with leader election and log compaction.",
+      "technologies": [
+        "Go",
+        "gRPC"
+      ]
+    },
+    {
+      "title": "Movie Recommender",
+      "description": "Hybrid recommender combining matrix factorisation with content features.",
+      "technologies": [
+        "Python",
+        "scikit-learn",
+        "Spark"
+      ]
+    },
+    {
+      "title": "Drone Path Planner",
+      "description": "Plans collision-free paths for multiple drones using A* and velocity obstacles.",
+      "technologies": [
+        "C++",
+        "ROS"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Vision Lab, Northfield Institute of Technology",
+      "role": "Research Assistant",
+      "duration": "May 2027 - Jul 2027",
+      "description": "Worked on self-supervised pretraining for medical images."
+    },
+    {
+      "company": "Brightwave Analytics",
+      "role": "Data Science Intern",
+      "duration": "Mar 2027 - May 2027",
+      "description": "Built churn models and automated weekly reporting pipelines."
+    }
+  ],
+  "positions_of_responsibility": [
+    {
+      "organization": "Coding Club",
+      "role": "Coordinator",
+      "duration": "2025 - 2026"
+    }
+  ]
+}

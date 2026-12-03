@@ -1,0 +1,118 @@
+{
+  "name": "Tara Kulkarni",
+  "email": "tara.kulkarni@example.com",
+  "phone": "+91 9191844356",
+  "education": [
+    {
+      "institution": "Silverpine Institute of Technology",
+      "degree": "B.Sc. in Mathematics and Computing",
+      "year": "2022 - 2026",
+      "cgpa": "7.93"
+    },
+    {
+      "institution": "Greenwood Senior Secondary School",
+      "degree": "Class XII (CBSE)",
+      "year": "2022",
+      "cgpa": "96%"
+    }
+  ],
+  "skills": [
+    "Redis",
+    "Git",
+    "Go",
+    "JavaScript",
+    "TensorFlow",
+    "AWS",
+    "Next.js",
+    "Kubernetes",
+    "Pandas",
+    "TypeScript"
+  ],
+  "projects": [
+    {
+      "title": "Crop Disease Classifier",
+      "description": "Classifies leaf images into 12 disease classes and suggests treatments.",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "Flask"
+      ]
+    },
+    {
+      "title": "Smart Parking Detector",
+      "description": "Detects free parking spots from CCTV frames using a YOLO-based model and serves counts to a web dashboard.",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "OpenCV",
+        "FastAPI"
+      ]
+    },
+    {
+      "title": "Portfolio Optimiser",
+      "description": "Mean-variance optimiser with transaction costs and a rolling backtest.",
+      "technologies": [
+        "Python",
+        "CVXPY",
+        "NumPy"
+      ]
+    },
+    {
+      "title": "Code Snippet Search",
+      "description": "Semantic search over code snippets using sentence embeddings and a vector index.",
+      "technologies": [
+        "Python",
+        "FAISS",
+        "FastAPI"
+      ]
+    },
+    {
+      "title": "Expense Splitter",
+      "description": "Mobile-friendly app that tracks shared expenses and minimises the number of settlements.",
+      "technologies": [
+        "TypeScript",
+        "Next.js",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "title": "Weather Station Dashboard",
+      "description": "Collects sensor data from an ESP32 station and shows live charts.",
+      "technologies": [
+        "C",
+        "JavaScript",
+        "InfluxDB"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Kestrel Fintech",
+      "role": "Backend Intern",
+      "duration": "Sep 2025 - Oct 2025",
+      "description": "Migrated payment reconciliation jobs to an event-driven pipeline."
+    }
+  ],
+  "positions_of_responsibility": [
+    {
+      "organization": "Robotics Society",
+      "role": "Core Member",
+      "duration": "2023 - 2024"
+    },
+    {
+      "organization": "Annual Tech Fest",
+      "role": "Events Head",
+      "duration": "2023 - 2024"
+    },
+    {
+      "organization": "Music Club",
+      "role": "Secretary",
+      "duration": "2023 - 2024"
+    },
+    {
+      "organization": "Placement Cell",
+      "role": "Student Coordinator",
+      "duration": "2023 - 2024"
+    }
+  ]
+}

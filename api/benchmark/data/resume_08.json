@@ -1,0 +1,72 @@
+{
+  "name": "Niharika Kapoor",
+  "email": "niharika.kapoor@example.com",
+  "phone": "+91 9450085734",
+  "education": [
+    {
+      "institution": "Ridgeway College of Engineering",
+      "degree": "B.Sc. in Mathematics and Computing",
+      "year": "2022 - 2026",
+      "cgpa": "8.60"
+    }
+  ],
+  "skills": [
+    "Node.js",
+    "React",
+    "Go",
+    "FastAPI",
+    "PostgreSQL",
+    "scikit-learn",
+    "Django"
+  ],
+  "projects": [
+    {
+      "title": "Stock Sentiment Tracker",
+      "description": "Scrapes financial news, scores sentiment with a fine-tuned transformer and plots it against prices.",
+      "technologies": [
+        "Python",
+        "Hugging Face",
+        "Pandas"
+      ]
+    },
+    {
+      "title": "Weather Station Dashboard",
+      "description": "Collects sensor data from an ESP32 station and shows live charts.",
+      "technologies": [
+        "C",
+        "JavaScript",
+        "InfluxDB"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Orbital Systems",
+      "role": "Software Engineering Intern",
+      "duration": "Mar 2025 - Apr 2025",
+      "description": "Implemented REST endpoints and cut p95 latency of the search service."
+    }
+  ],
+  "positions_of_responsibility": [
+    {
+      "organization": "Debating Society",
+      "role": "Member",
+      "duration": "2023 - 2024"
+    },
+    {
+      "organization": "Music Club",
+      "role": "Secretary",
+      "duration": "2023 - 2024"
+    },
+    {
+      "organization": "Coding Club",
+      "role": "Coordinator",
+      "duration": "2023 - 2024"
+    },
+    {
+      "organization": "Entrepreneurship Cell",
+      "role": "Volunteer",
+      "duration": "2023 - 2024"
+    }
+  ]
+}

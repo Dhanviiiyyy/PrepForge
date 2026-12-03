@@ -33,6 +33,8 @@ api/
 │   ├── schemas/
 │   ├── services/
 │   └── api/v1/
+├── benchmark/     Synthetic resume set and extraction benchmark
+└── tests/         pytest suite (LLM, database and auth mocked)
 ```
 
 The backend follows a layered architecture:
@@ -162,6 +164,41 @@ Open:
 ```
 http://localhost:3000
 ```
+
+---
+
+## Evaluation
+
+Resume extraction is the step everything else depends on, so it is measured rather than eyeballed.
+
+**Benchmark set.** `api/benchmark/` generates 20 synthetic resumes (invented people, schools and companies) with known ground truth. They cover four layouts (classic, two-column, compact, education-as-table) and the cases that trip extractors up:
+
+- unusual section headings ("Things I've Built", "Work History", "Leadership")
+- resumes with no work experience
+- club-heavy resumes, where society roles must not be counted as jobs
+- long resumes with 5–6 projects
+
+**Metrics.** Each extracted resume is compared field by field with the ground truth. List fields (skills, education, projects, project technologies, experience, positions of responsibility) are scored with precision, recall and F1, using fuzzy one-to-one matching on titles and organisation names; an extracted item with no match counts as invented. The benchmark also reports name / email / phone accuracy, how often a club role is filed as a job (or the reverse), failed extractions, latency, and, separately, how much of the ground truth survives PDF text extraction.
+
+```bash
+cd api
+python -m benchmark.run --parse-only   # PDF parsing stage only, no API key needed
+python -m benchmark.run                # full pipeline with Gemini (needs GEMINI_API_KEY)
+```
+
+Results are written to `api/benchmark/results/`.
+
+---
+
+## Testing
+
+```bash
+cd api
+pip install -r requirements-dev.txt
+python -m pytest
+```
+
+The suite runs offline: the Gemini client, the database session and the auth dependency are replaced with fakes. It covers upload validation (type, size, magic bytes), PDF parsing across all benchmark layouts plus corrupted, encrypted and image-only PDFs, prompt construction and error handling in the LLM services, the benchmark scorer, and every API route, including checks that resumes and sessions are only looked up for the requesting user.
 
 ---
 

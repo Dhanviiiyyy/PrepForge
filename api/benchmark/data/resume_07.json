@@ -1,0 +1,53 @@
+{
+  "name": "Leela Rao",
+  "email": "leela.rao@example.com",
+  "phone": "+91 9245326801",
+  "education": [
+    {
+      "institution": "Coastal Institute of Science",
+      "degree": "M.Tech in Data Science",
+      "year": "2024 - 2028",
+      "cgpa": "8.15"
+    }
+  ],
+  "skills": [
+    "Git",
+    "Go",
+    "NumPy",
+    "Python",
+    "SQL",
+    "Linux",
+    "Java",
+    "C++",
+    "Pandas",
+    "MongoDB"
+  ],
+  "projects": [
+    {
+      "title": "Smart Parking Detector",
+      "description": "Detects free parking spots from CCTV frames using a YOLO-based model and serves counts to a web dashboard.",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "OpenCV",
+        "FastAPI"
+      ]
+    },
+    {
+      "title": "Drone Path Planner",
+      "description": "Plans collision-free paths for multiple drones using A* and velocity obstacles.",
+      "technologies": [
+        "C++",
+        "ROS"
+      ]
+    }
+  ],
+  "experience": [],
+  "positions_of_responsibility": [
+    {
+      "organization": "Annual Tech Fest",
+      "role": "Events Head",
+      "duration": "2025 - 2026"
+    }
+  ]
+}

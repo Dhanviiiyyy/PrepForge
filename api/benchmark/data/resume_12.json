@@ -1,0 +1,60 @@
+{
+  "name": "Aarav Reddy",
+  "email": "aarav.reddy@example.com",
+  "phone": "+91 9934060420",
+  "education": [
+    {
+      "institution": "Ridgeway College of Engineering",
+      "degree": "B.Tech in Computer Science",
+      "year": "2023 - 2027",
+      "cgpa": "7.16"
+    },
+    {
+      "institution": "Hillcrest Public School",
+      "degree": "Class XII (CBSE)",
+      "year": "2023",
+      "cgpa": "86%"
+    }
+  ],
+  "skills": [
+    "Redis",
+    "Next.js",
+    "Node.js",
+    "Pandas",
+    "scikit-learn",
+    "Django"
+  ],
+  "projects": [
+    {
+      "title": "Weather Station Dashboard",
+      "description": "Collects sensor data from an ESP32 station and shows live charts.",
+      "technologies": [
+        "C",
+        "JavaScript",
+        "InfluxDB"
+      ]
+    },
+    {
+      "title": "Traffic Signal Optimiser",
+      "description": "Reinforcement-learning agent that schedules signals in a SUMO traffic simulation.",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "SUMO"
+      ]
+    }
+  ],
+  "experience": [],
+  "positions_of_responsibility": [
+    {
+      "organization": "Robotics Society",
+      "role": "Core Member",
+      "duration": "2024 - 2025"
+    },
+    {
+      "organization": "Music Club",
+      "role": "Secretary",
+      "duration": "2024 - 2025"
+    }
+  ]
+}

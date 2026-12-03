@@ -1,0 +1,68 @@
+{
+  "name": "Rahul Das",
+  "email": "rahul.das@example.com",
+  "phone": "+91 9967539665",
+  "education": [
+    {
+      "institution": "Eastbrook Technical University",
+      "degree": "B.Tech in Computer Science",
+      "year": "2023 - 2027",
+      "cgpa": "9.33"
+    },
+    {
+      "institution": "Greenwood Senior Secondary School",
+      "degree": "Class XII (CBSE)",
+      "year": "2023",
+      "cgpa": "92%"
+    }
+  ],
+  "skills": [
+    "Docker",
+    "Git",
+    "React",
+    "PyTorch",
+    "Django",
+    "JavaScript",
+    "FastAPI",
+    "Flask",
+    "Java",
+    "OpenCV",
+    "Redis"
+  ],
+  "projects": [
+    {
+      "title": "Distributed Key-Value Store",
+      "description": "A Raft-replicated key-value store with leader election and log compaction.",
+      "technologies": [
+        "Go",
+        "gRPC"
+      ]
+    },
+    {
+      "title": "Crop Disease Classifier",
+      "description": "Classifies leaf images into 12 disease classes and suggests treatments.",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "Flask"
+      ]
+    },
+    {
+      "title": "Library Management System",
+      "description": "Desktop app for issuing, returning and reserving books with fine calculation.",
+      "technologies": [
+        "Java",
+        "MySQL"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Department of Computer Science, Lakeview University",
+      "role": "Teaching Assistant",
+      "duration": "Jan 2026 - Feb 2026",
+      "description": "Ran weekly labs for an introductory programming course."
+    }
+  ],
+  "positions_of_responsibility": []
+}

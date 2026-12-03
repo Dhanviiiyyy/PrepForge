@@ -1,0 +1,69 @@
+{
+  "name": "Rahul Reddy",
+  "email": "rahul.reddy@example.com",
+  "phone": "+91 9954018130",
+  "education": [
+    {
+      "institution": "Silverpine Institute of Technology",
+      "degree": "B.Tech in Artificial Intelligence",
+      "year": "2022 - 2026",
+      "cgpa": "7.24"
+    },
+    {
+      "institution": "Riverside Academy",
+      "degree": "Class XII (CBSE)",
+      "year": "2022",
+      "cgpa": "89%"
+    }
+  ],
+  "skills": [
+    "Docker",
+    "Kubernetes",
+    "SQL",
+    "Python",
+    "Next.js",
+    "Go",
+    "Spark"
+  ],
+  "projects": [
+    {
+      "title": "Campus Lost and Found",
+      "description": "A web app where students post lost items and get matched with found reports by image similarity.",
+      "technologies": [
+        "React",
+        "Node.js",
+        "MongoDB"
+      ]
+    },
+    {
+      "title": "Weather Station Dashboard",
+      "description": "Collects sensor data from an ESP32 station and shows live charts.",
+      "technologies": [
+        "C",
+        "JavaScript",
+        "InfluxDB"
+      ]
+    },
+    {
+      "title": "Drone Path Planner",
+      "description": "Plans collision-free paths for multiple drones using A* and velocity obstacles.",
+      "technologies": [
+        "C++",
+        "ROS"
+      ]
+    }
+  ],
+  "experience": [],
+  "positions_of_responsibility": [
+    {
+      "organization": "Music Club",
+      "role": "Secretary",
+      "duration": "2023 - 2024"
+    },
+    {
+      "organization": "Debating Society",
+      "role": "Member",
+      "duration": "2023 - 2024"
+    }
+  ]
+}

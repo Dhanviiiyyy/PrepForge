@@ -1,0 +1,66 @@
+{
+  "name": "Zoya Joshi",
+  "email": "zoya.joshi@example.com",
+  "phone": "+91 9373776576",
+  "education": [
+    {
+      "institution": "Lakeview University",
+      "degree": "B.Tech in Computer Science",
+      "year": "2022 - 2026",
+      "cgpa": "7.05"
+    },
+    {
+      "institution": "Hillcrest Public School",
+      "degree": "Class XII (CBSE)",
+      "year": "2022",
+      "cgpa": "89%"
+    }
+  ],
+  "skills": [
+    "TypeScript",
+    "MongoDB",
+    "Node.js",
+    "Java",
+    "JavaScript",
+    "Next.js",
+    "C++",
+    "OpenCV"
+  ],
+  "projects": [
+    {
+      "title": "Traffic Signal Optimiser",
+      "description": "Reinforcement-learning agent that schedules signals in a SUMO traffic simulation.",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "SUMO"
+      ]
+    },
+    {
+      "title": "Drone Path Planner",
+      "description": "Plans collision-free paths for multiple drones using A* and velocity obstacles.",
+      "technologies": [
+        "C++",
+        "ROS"
+      ]
+    },
+    {
+      "title": "Code Snippet Search",
+      "description": "Semantic search over code snippets using sentence embeddings and a vector index.",
+      "technologies": [
+        "Python",
+        "FAISS",
+        "FastAPI"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Kestrel Fintech",
+      "role": "Backend Intern",
+      "duration": "Jan 2025 - Apr 2025",
+      "description": "Migrated payment reconciliation jobs to an event-driven pipeline."
+    }
+  ],
+  "positions_of_responsibility": []
+}

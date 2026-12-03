@@ -1,0 +1,101 @@
+{
+  "name": "Priya Bhat",
+  "email": "priya.bhat@example.com",
+  "phone": "+91 9617665009",
+  "education": [
+    {
+      "institution": "Northfield Institute of Technology",
+      "degree": "B.Sc. in Mathematics and Computing",
+      "year": "2022 - 2026",
+      "cgpa": "8.89"
+    }
+  ],
+  "skills": [
+    "PyTorch",
+    "Next.js",
+    "NumPy",
+    "Redis",
+    "TensorFlow",
+    "OpenCV",
+    "MongoDB",
+    "React",
+    "Flask",
+    "Linux"
+  ],
+  "projects": [
+    {
+      "title": "Crop Disease Classifier",
+      "description": "Classifies leaf images into 12 disease classes and suggests treatments.",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "Flask"
+      ]
+    },
+    {
+      "title": "Compiler for Mini-C",
+      "description": "A compiler for a subset of C that emits x86-64 assembly, with register allocation.",
+      "technologies": [
+        "C++",
+        "LLVM"
+      ]
+    },
+    {
+      "title": "Movie Recommender",
+      "description": "Hybrid recommender combining matrix factorisation with content features.",
+      "technologies": [
+        "Python",
+        "scikit-learn",
+        "Spark"
+      ]
+    },
+    {
+      "title": "Smart Parking Detector",
+      "description": "Detects free parking spots from CCTV frames using a YOLO-based model and serves counts to a web dashboard.",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "OpenCV",
+        "FastAPI"
+      ]
+    },
+    {
+      "title": "Fake News Detector",
+      "description": "Classifies news articles with a BiLSTM and explains predictions with attention maps.",
+      "technologies": [
+        "Python",
+        "TensorFlow"
+      ]
+    },
+    {
+      "title": "Stock Sentiment Tracker",
+      "description": "Scrapes financial news, scores sentiment with a fine-tuned transformer and plots it against prices.",
+      "technologies": [
+        "Python",
+        "Hugging Face",
+        "Pandas"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Vision Lab, Northfield Institute of Technology",
+      "role": "Research Assistant",
+      "duration": "Jun 2025 - Jul 2025",
+      "description": "Worked on self-supervised pretraining for medical images."
+    },
+    {
+      "company": "Department of Computer Science, Lakeview University",
+      "role": "Teaching Assistant",
+      "duration": "May 2025 - Aug 2025",
+      "description": "Ran weekly labs for an introductory programming course."
+    }
+  ],
+  "positions_of_responsibility": [
+    {
+      "organization": "Entrepreneurship Cell",
+      "role": "Volunteer",
+      "duration": "2023 - 2024"
+    }
+  ]
+}

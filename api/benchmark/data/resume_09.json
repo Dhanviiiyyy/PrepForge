@@ -1,0 +1,71 @@
+{
+  "name": "Vikram Das",
+  "email": "vikram.das@example.com",
+  "phone": "+91 9863371907",
+  "education": [
+    {
+      "institution": "Northfield Institute of Technology",
+      "degree": "B.Tech in Artificial Intelligence",
+      "year": "2024 - 2028",
+      "cgpa": "8.81"
+    },
+    {
+      "institution": "Riverside Academy",
+      "degree": "Class XII (CBSE)",
+      "year": "2024",
+      "cgpa": "87%"
+    }
+  ],
+  "skills": [
+    "Redis",
+    "OpenCV",
+    "JavaScript",
+    "NumPy",
+    "PyTorch",
+    "FastAPI",
+    "Next.js"
+  ],
+  "projects": [
+    {
+      "title": "Stock Sentiment Tracker",
+      "description": "Scrapes financial news, scores sentiment with a fine-tuned transformer and plots it against prices.",
+      "technologies": [
+        "Python",
+        "Hugging Face",
+        "Pandas"
+      ]
+    },
+    {
+      "title": "Weather Station Dashboard",
+      "description": "Collects sensor data from an ESP32 station and shows live charts.",
+      "technologies": [
+        "C",
+        "JavaScript",
+        "InfluxDB"
+      ]
+    },
+    {
+      "title": "Compiler for Mini-C",
+      "description": "A compiler for a subset of C that emits x86-64 assembly, with register allocation.",
+      "technologies": [
+        "C++",
+        "LLVM"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Nimbus Labs",
+      "role": "Machine Learning Intern",
+      "duration": "Mar 2027 - May 2027",
+      "description": "Trained image classifiers and set up experiment tracking."
+    }
+  ],
+  "positions_of_responsibility": [
+    {
+      "organization": "Entrepreneurship Cell",
+      "role": "Volunteer",
+      "duration": "2025 - 2026"
+    }
+  ]
+}

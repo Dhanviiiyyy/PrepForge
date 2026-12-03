@@ -1,0 +1,73 @@
+{
+  "name": "Leela Desai",
+  "email": "leela.desai@example.com",
+  "phone": "+91 9602189461",
+  "education": [
+    {
+      "institution": "Coastal Institute of Science",
+      "degree": "M.Tech in Data Science",
+      "year": "2022 - 2026",
+      "cgpa": "8.35"
+    },
+    {
+      "institution": "Riverside Academy",
+      "degree": "Class XII (CBSE)",
+      "year": "2022",
+      "cgpa": "97%"
+    }
+  ],
+  "skills": [
+    "Linux",
+    "SQL",
+    "Go",
+    "Rust",
+    "Python",
+    "Java",
+    "Django",
+    "MongoDB"
+  ],
+  "projects": [
+    {
+      "title": "Library Management System",
+      "description": "Desktop app for issuing, returning and reserving books with fine calculation.",
+      "technologies": [
+        "Java",
+        "MySQL"
+      ]
+    },
+    {
+      "title": "Expense Splitter",
+      "description": "Mobile-friendly app that tracks shared expenses and minimises the number of settlements.",
+      "technologies": [
+        "TypeScript",
+        "Next.js",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "title": "Smart Parking Detector",
+      "description": "Detects free parking spots from CCTV frames using a YOLO-based model and serves counts to a web dashboard.",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "OpenCV",
+        "FastAPI"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Orbital Systems",
+      "role": "Software Engineering Intern",
+      "duration": "Sep 2025 - Dec 2025",
+      "description": "Implemented REST endpoints and cut p95 latency of the search service."
+    },
+    {
+      "company": "Nimbus Labs",
+      "role": "Machine Learning Intern",
+      "duration": "Sep 2025 - Oct 2025",
+      "description": "Trained image classifiers and set up experiment tracking."
+    }
+  ],
+  "positions_of_responsibility": []
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Kiran Pillai",
+  "email": "kiran.pillai@example.com",
+  "phone": "+91 9473294770",
+  "education": [
+    {
+      "institution": "Ridgeway College of Engineering",
+      "degree": "M.Tech in Data Science",
+      "year": "2023 - 2027",
+      "cgpa": "8.79"
+    }
+  ],
+  "skills": [
+    "Next.js",
+    "Spark",
+    "TensorFlow",
+    "Linux",
+    "Django",
+    "TypeScript"
+  ],
+  "projects": [
+    {
+      "title": "Smart Parking Detector",
+      "description": "Detects free parking spots from CCTV frames using a YOLO-based model and serves counts to a web dashboard.",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "OpenCV",
+        "FastAPI"
+      ]
+    },
+    {
+      "title": "Resume Keyword Matcher",
+      "description": "Ranks resumes against job descriptions using TF-IDF and embeddings.",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "scikit-learn"
+      ]
+    },
+    {
+      "title": "Drone Path Planner",
+      "description": "Plans collision-free paths for multiple drones using A* and velocity obstacles.",
+      "technologies": [
+        "C++",
+        "ROS"
+      ]
+    }
+  ],
+  "experience": [],
+  "positions_of_responsibility": [
+    {
+      "organization": "Entrepreneurship Cell",
+      "role": "Volunteer",
+      "duration": "2024 - 2025"
+    }
+  ]
+}

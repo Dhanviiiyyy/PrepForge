@@ -1,0 +1,78 @@
+{
+  "name": "Omar Reddy",
+  "email": "omar.reddy@example.com",
+  "phone": "+91 9825762789",
+  "education": [
+    {
+      "institution": "Silverpine Institute of Technology",
+      "degree": "B.E. in Electronics and Communication",
+      "year": "2022 - 2026",
+      "cgpa": "9.41"
+    }
+  ],
+  "skills": [
+    "NumPy",
+    "TensorFlow",
+    "Linux",
+    "Pandas",
+    "C++",
+    "Kubernetes",
+    "Docker",
+    "FastAPI"
+  ],
+  "projects": [
+    {
+      "title": "Compiler for Mini-C",
+      "description": "A compiler for a subset of C that emits x86-64 assembly, with register allocation.",
+      "technologies": [
+        "C++",
+        "LLVM"
+      ]
+    },
+    {
+      "title": "Traffic Signal Optimiser",
+      "description": "Reinforcement-learning agent that schedules signals in a SUMO traffic simulation.",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "SUMO"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Kestrel Fintech",
+      "role": "Backend Intern",
+      "duration": "May 2025 - Jul 2025",
+      "description": "Migrated payment reconciliation jobs to an event-driven pipeline."
+    },
+    {
+      "company": "Brightwave Analytics",
+      "role": "Data Science Intern",
+      "duration": "Jun 2025 - Sep 2025",
+      "description": "Built churn models and automated weekly reporting pipelines."
+    }
+  ],
+  "positions_of_responsibility": [
+    {
+      "organization": "Coding Club",
+      "role": "Coordinator",
+      "duration": "2023 - 2024"
+    },
+    {
+      "organization": "Music Club",
+      "role": "Secretary",
+      "duration": "2023 - 2024"
+    },
+    {
+      "organization": "Annual Tech Fest",
+      "role": "Events Head",
+      "duration": "2023 - 2024"
+    },
+    {
+      "organization": "Robotics Society",
+      "role": "Core Member",
+      "duration": "2023 - 2024"
+    }
+  ]
+}
