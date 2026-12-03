@@ -4,6 +4,19 @@ An AI-powered interview preparation platform that extracts structured informatio
 
 Users upload a resume, select one of their projects, answer AI-generated questions about it, and receive structured feedback on their responses.
 
+## Demo
+
+**1. Upload a resume.** The PDF is validated, parsed and turned into structured data.
+
+![Upload page](docs/screenshots/upload.png)
+
+**2. Answer five questions about one of your projects.** Each one targets a different area: implementation, design, tradeoffs, scalability, debugging.
+
+![Grilling questions](docs/screenshots/questions.png)
+
+**3. Get feedback.** An overall assessment, plus what a strong answer would include for each question.
+
+![Feedback page](docs/screenshots/feedback.png)
 
 ---
 
