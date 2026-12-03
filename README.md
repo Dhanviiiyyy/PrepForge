@@ -129,7 +129,7 @@ Create `api/.env`
 
 ```env
 DATABASE_URL=your_database_url
-GEMINI_API_KEY=your_api_key
+GEMINI_API_KEY= your_api_key
 ALLOWED_ORIGINS=http://localhost:3000
 ```
 
